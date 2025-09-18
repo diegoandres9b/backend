@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "t_asks",
+  "info": {
+    "singularName": "t-ask",
+    "pluralName": "t-asks",
+    "displayName": "TAsk"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Titulo": {
+      "type": "string",
+      "required": true
+    },
+    "Estado": {
+      "type": "enumeration",
+      "required": true,
+      "default": "Pendiente",
+      "enum": [
+        "Pendiente",
+        "Completado",
+        "En proceso"
+      ]
+    }
+  }
+}

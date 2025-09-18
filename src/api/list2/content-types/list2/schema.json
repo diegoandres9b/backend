@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "list2s",
+  "info": {
+    "singularName": "list2",
+    "pluralName": "list2s",
+    "displayName": "list2"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "cartelera": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "fecha_pelicula": {
+      "type": "string",
+      "required": true
+    },
+    "duracion_pelicula": {
+      "type": "integer",
+      "required": true,
+      "max": 500
+    },
+    "titulo_pelicula": {
+      "type": "string",
+      "required": true
+    },
+    "descripcion_pelicula": {
+      "type": "text",
+      "required": true
+    },
+    "categorias": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::categoria.categoria",
+      "mappedBy": "list_2s"
+    }
+  }
+}
